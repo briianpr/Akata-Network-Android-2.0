@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a4dff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Akata">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Akata Network Mobile App</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="phone-shell">
+      <div class="status-bar"><span>9:41</span><div class="status-icons"><span>●●●</span><span>⌁</span><span>▰</span></div></div>
+      <main>
+        <section id="splash" class="app-screen active"></section>
+        <section id="onboarding" class="app-screen"></section>
+        <section id="home" class="app-screen"></section>
+        <section id="explore" class="app-screen"></section>
+        <section id="detail" class="app-screen"></section>
+        <section id="invest" class="app-screen"></section>
+        <section id="wishlist" class="app-screen"></section>
+        <section id="profile" class="app-screen"></section>
+        <section id="consult" class="app-screen"></section>
+      </main>
+      <button class="wa-float" id="waFloat" title="WhatsApp">💬</button>
+      <nav class="bottom-nav" id="bottomNav"></nav>
+      <div class="toast" id="toast"></div>
+    </div>
+  </div>
+  <script src="assets/js/app-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
